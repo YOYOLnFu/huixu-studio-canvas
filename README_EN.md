@@ -8,7 +8,7 @@
 > [!IMPORTANT]
 > This is the official product showcase and feedback repository. It does not contain the Huixu source code and is not an open-source software repository.
 
-![Huixu visual workflow example](docs/media/direction-board.webp)
+![Huixu infinite canvas workflow](docs/media/canvas-workflow.webp)
 
 Huixu brings references, prompts, AI generation, result versions, reusable assets and project delivery into one persistent canvas. It is designed for creators and visual teams whose work continues beyond a single prompt.
 
@@ -23,6 +23,34 @@ Huixu brings references, prompts, AI generation, result versions, reusable asset
 - Read-only project publishing and project duplication
 - Team roles, storage quotas and shared point budgets
 - Capability-based model routing and route health management
+
+## Product Interface
+
+Screenshots below are from the `0.2.5` demo environment. Displayed data is illustrative; the live product remains the source of truth.
+
+### Generation in context
+
+![Video generation settings inside the canvas](docs/media/generation-panel.webp)
+
+Prompts, references, model parameters, estimated points and generation actions stay inside the active canvas workflow.
+
+### Usage and billing visibility
+
+![Personal usage and point history](docs/media/workspace-usage.webp)
+
+Creators can inspect point reservations, refunds, storage usage and recent account activity without asking an administrator.
+
+### Persistent project spaces
+
+![Workspace and project gallery](docs/media/project-gallery.webp)
+
+Personal and team workspaces keep canvases, project history and capacity status organized in one place.
+
+### Operations and governance
+
+![Huixu operations dashboard](docs/media/operations-dashboard.webp)
+
+The administration workspace covers users, workspaces, canvases, model routing, storage, billing, audits and security controls.
 
 ## Product Status
 
