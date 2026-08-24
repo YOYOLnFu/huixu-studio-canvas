@@ -71,9 +71,9 @@ A single workspace can preserve character references, story beats, generated sce
 
 ### Generated Video
 
-[![AI-generated video preview; click to open](docs/media/generated-video-poster.webp)](docs/media/ai-generated-video.mp4)
+![Animated preview of the 15-second AI-generated video](docs/media/generated-video-preview.webp)
 
-<p align="center"><strong>Click the frame to open the 15-second generated video</strong> · H.264 · 1280×720</p>
+<p align="center"><strong>15-second silent animated preview</strong> · <a href="https://github.com/YOYOLnFu/huixu-studio-canvas/raw/refs/heads/main/docs/media/ai-generated-video.mp4">Download the original MP4</a> · H.264 · 1280×720</p>
 
 ## Product Status
 

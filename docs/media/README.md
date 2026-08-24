@@ -12,6 +12,7 @@
 - `generated-character-sheet.webp`：角色多角度一致性示例
 - `generated-museum-scene.webp`：AI 生成场景示例
 - `generated-video-poster.webp`：生成视频预览帧
+- `generated-video-preview.webp`：15 秒无声动态视频预览
 - `ai-generated-video.mp4`：15 秒 AI 生成视频示例
 
 这些文件用于介绍绘序，不以开源许可发布。使用边界见仓库根目录的 [品牌规范](../../BRAND.md) 与 [许可声明](../../LICENSE)。

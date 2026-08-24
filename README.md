@@ -105,9 +105,9 @@ flowchart LR
 
 ### 视频生成结果
 
-[![AI 生成视频预览，点击打开视频](docs/media/generated-video-poster.webp)](docs/media/ai-generated-video.mp4)
+![15 秒 AI 生成视频动态预览](docs/media/generated-video-preview.webp)
 
-<p align="center"><strong>点击画面打开 15 秒 AI 生成视频</strong> · H.264 · 1280×720</p>
+<p align="center"><strong>15 秒无声动态预览</strong> · <a href="https://github.com/YOYOLnFu/huixu-studio-canvas/raw/refs/heads/main/docs/media/ai-generated-video.mp4">下载 MP4 原片</a> · H.264 · 1280×720</p>
 
 ## 适合谁
 
