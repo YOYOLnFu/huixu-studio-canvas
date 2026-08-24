@@ -14,6 +14,7 @@
 - `generated-video-poster.webp`：生成视频预览帧
 - `generated-video-preview.webp`：15 秒无声动态视频预览
 - `ai-generated-video.mp4`：15 秒 AI 生成视频示例
+- `wechat-contact.png`：公开商务联系微信二维码（已去除头像与昵称区域）
 
 这些文件用于介绍绘序，不以开源许可发布。使用边界见仓库根目录的 [品牌规范](../../BRAND.md) 与 [许可声明](../../LICENSE)。
 

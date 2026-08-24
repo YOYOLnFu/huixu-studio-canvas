@@ -129,7 +129,12 @@ flowchart LR
 - 产品问题：提交 [Bug Report](../../issues/new?template=bug_report.yml)
 - 功能建议：提交 [Feature Request](../../issues/new?template=feature_request.yml)
 - 安全问题：请先阅读 [SECURITY.md](SECURITY.md)，不要在公开 Issue 中披露漏洞细节
-- 商务、私有化和合作：通过在线站点的支持入口联系
+- 商务、私有化和合作：发送邮件至 [yoyo@seqvec.com](mailto:yoyo@seqvec.com)，或添加微信
+
+<p align="center">
+  <img src="docs/media/wechat-contact.png" width="280" alt="绘序商务联系微信二维码" />
+  <br />扫码添加微信，备注“绘序”或你的合作事项
+</p>
 
 ## 关于这个仓库
 

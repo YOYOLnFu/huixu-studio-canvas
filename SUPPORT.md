@@ -20,6 +20,10 @@
 
 这类问题不适合公开 Issue。请登录 [绘序](https://studio.seqvec.com/) 后通过站内支持入口联系，并提供订单号或任务编号。
 
+## 商务与合作
+
+私有化部署、团队合作、媒体采访和其他商务事项，请发送邮件至 [yoyo@seqvec.com](mailto:yoyo@seqvec.com)，或扫描 README 中的微信二维码。邮件中请说明合作方向和期望的联系方式，不要附带密码、Cookie、API Key 或私有工程文件。
+
 ## 安全问题
 
 请阅读 [SECURITY.md](SECURITY.md)。不要在公开 Issue 中发布漏洞利用步骤、敏感接口或用户数据。

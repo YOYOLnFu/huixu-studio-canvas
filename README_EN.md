@@ -87,4 +87,13 @@ New accounts do not receive free generation points by default. Public content an
 
 Use GitHub Issues for reproducible product bugs and feature requests. Please read [SECURITY.md](SECURITY.md) before reporting a security issue, and do not publish vulnerability details in a public issue.
 
+## Contact
+
+For product partnerships, private deployment or business inquiries, email [yoyo@seqvec.com](mailto:yoyo@seqvec.com) or scan the WeChat QR code below.
+
+<p align="center">
+  <img src="docs/media/wechat-contact.png" width="280" alt="WeChat contact QR code" />
+  <br />Please mention “Huixu” or your collaboration topic.
+</p>
+
 Copyright © 2026 Huixu Studio. All rights reserved. See [LICENSE](LICENSE).
