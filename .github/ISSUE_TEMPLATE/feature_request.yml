@@ -1,0 +1,47 @@
+name: 功能建议
+description: 描述你的真实创作场景和希望改进的工作流
+title: "[Feature] "
+labels: ["enhancement", "needs-triage"]
+body:
+  - type: textarea
+    id: scenario
+    attributes:
+      label: 你正在完成什么任务？
+      placeholder: 描述项目、角色和使用频率。
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: 当前在哪里被打断？
+      placeholder: 说明现有流程、额外操作和造成的影响。
+    validations:
+      required: true
+  - type: textarea
+    id: outcome
+    attributes:
+      label: 你期望的结果
+      description: 不必限定具体按钮或布局，也可以描述最终状态。
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: 当前替代办法
+      description: 如果有，请说明你现在如何绕过这个问题。
+  - type: dropdown
+    id: area
+    attributes:
+      label: 相关模块
+      options:
+        - 无限画布
+        - 图像生成
+        - 视频生成
+        - 素材管理
+        - 工程分享
+        - 团队协作
+        - 充值与账单
+        - 模型与线路
+        - 其他
+    validations:
+      required: true
