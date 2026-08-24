@@ -52,6 +52,29 @@ Personal and team workspaces keep canvases, project history and capacity status 
 
 The administration workspace covers users, workspaces, canvases, model routing, storage, billing, audits and security controls.
 
+## Generated Results
+
+A single workspace can preserve character references, story beats, generated scenes and final video so each result can become context for the next iteration.
+
+<table>
+  <tr>
+    <td width="50%"><img src="docs/media/generated-storyboard.webp" alt="Emotion and shot storyboard" /></td>
+    <td width="50%"><img src="docs/media/generated-character-sheet.webp" alt="Multi-angle character reference" /></td>
+  </tr>
+  <tr>
+    <td align="center">Emotion and shot storyboard</td>
+    <td align="center">Multi-angle character consistency</td>
+  </tr>
+</table>
+
+![AI-generated scene](docs/media/generated-museum-scene.webp)
+
+### Generated Video
+
+[![AI-generated video preview; click to open](docs/media/generated-video-poster.webp)](docs/media/ai-generated-video.mp4)
+
+<p align="center"><strong>Click the frame to open the 15-second generated video</strong> · H.264 · 1280×720</p>
+
 ## Product Status
 
 Huixu is under active development. The current public version is `0.2.5`.

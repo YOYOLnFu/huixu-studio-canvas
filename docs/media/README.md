@@ -8,9 +8,11 @@
 - `workspace-usage.webp`：个人用量、容量与积分流水
 - `project-gallery.webp`：工作空间与项目列表
 - `operations-dashboard.webp`：平台运营管理概览
-- `direction-board.webp`：创作方向与构图示例
-- `reference-board.webp`：参考素材组织示例
-- `campaign-hero.webp`：视觉成片示例
+- `generated-storyboard.webp`：情绪与镜头分镜示例
+- `generated-character-sheet.webp`：角色多角度一致性示例
+- `generated-museum-scene.webp`：AI 生成场景示例
+- `generated-video-poster.webp`：生成视频预览帧
+- `ai-generated-video.mp4`：15 秒 AI 生成视频示例
 
 这些文件用于介绍绘序，不以开源许可发布。使用边界见仓库根目录的 [品牌规范](../../BRAND.md) 与 [许可声明](../../LICENSE)。
 

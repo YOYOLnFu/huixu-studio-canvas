@@ -86,18 +86,28 @@ flowchart LR
 
 生成结果不是工作流的终点。它可以继续回到画布，成为新的参考、分镜或版本分支。
 
-## 创作示例
+## 生成产物
+
+同一个工作空间可以沉淀角色参考、情绪分镜、场景画面和最终视频，让结果继续成为下一轮创作的上下文。
 
 <table>
   <tr>
-    <td width="50%"><img src="docs/media/reference-board.webp" alt="参考素材板" /></td>
-    <td width="50%"><img src="docs/media/campaign-hero.webp" alt="视觉成片" /></td>
+    <td width="50%"><img src="docs/media/generated-storyboard.webp" alt="情绪与镜头分镜" /></td>
+    <td width="50%"><img src="docs/media/generated-character-sheet.webp" alt="角色多角度参考" /></td>
   </tr>
   <tr>
-    <td align="center">参考、材质与方向组织</td>
-    <td align="center">面向交付的视觉结果</td>
+    <td align="center">情绪与镜头分镜</td>
+    <td align="center">角色多角度一致性参考</td>
   </tr>
 </table>
+
+![AI 生成场景画面](docs/media/generated-museum-scene.webp)
+
+### 视频生成结果
+
+[![AI 生成视频预览，点击打开视频](docs/media/generated-video-poster.webp)](docs/media/ai-generated-video.mp4)
+
+<p align="center"><strong>点击画面打开 15 秒 AI 生成视频</strong> · H.264 · 1280×720</p>
 
 ## 适合谁
 
