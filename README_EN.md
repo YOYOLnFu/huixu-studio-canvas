@@ -16,23 +16,45 @@ Huixu brings references, prompts, AI generation, result versions, reusable asset
 
 - Infinite canvas with connected media and generation nodes
 - AI image and video generation with model-aware parameters
+- Visual aspect-ratio controls and a clarity/resolution matrix
 - Image, video and audio references
+- Previous/next preview for multi-image and multi-video results
+- Crop, rotate, mirror, erase, split, frame capture, audio extraction and trimming tools
 - Collapsible canvas groups for large projects
 - Workspace asset library and reusable generation results
 - Task history, version comparison, billing and automatic refunds
 - Read-only project publishing and project duplication
 - Team roles, storage quotas and shared point budgets
-- Capability-based model routing and route health management
+- Model categories, icons, access groups and route health management
+- Capability-based model routing with unified billing
+- Canvas agent skills that plan nodes and turn a script into executable storyboard shots
+- Reusable prompts, official templates and canvas templates
+- In-product support tickets with admin replies, announcements and release notes
 
 ## Product Interface
 
-Screenshots below are from the `0.2.5` demo environment. Displayed data is illustrative; the live product remains the source of truth.
+Screenshots below are from the current public showcase version `1.0.4`. They describe product direction and interaction; displayed data is showcase material, not a demo or production configuration.
 
-### Generation in context
+### Visual generation controls in context
 
-![Video generation settings inside the canvas](docs/media/generation-panel.webp)
+![Image generation settings inside the canvas](docs/media/generation-panel.webp)
 
-Prompts, references, model parameters, estimated points and generation actions stay inside the active canvas workflow.
+Prompts, references, visual aspect-ratio controls, clarity, estimated points and generation actions stay inside the active canvas workflow.
+
+### Multi-result previews stay connected
+
+<table>
+  <tr>
+    <td width="50%"><img src="docs/media/video-generation.webp" alt="Video generation settings and references" /></td>
+    <td width="50%"><img src="docs/media/canvas-workflow.webp" alt="Connected canvas generation workflow" /></td>
+  </tr>
+  <tr>
+    <td align="center">Video parameters, references and preview</td>
+    <td align="center">Multiple results continuing through one canvas</td>
+  </tr>
+</table>
+
+Multiple images or videos in one generation card can be previewed with previous/next controls, while stacked reference thumbnails remain individually selectable.
 
 ### Usage and billing visibility
 
@@ -50,7 +72,13 @@ Personal and team workspaces keep canvases, project history and capacity status 
 
 ![Huixu operations dashboard](docs/media/operations-dashboard.webp)
 
-The administration workspace covers users, workspaces, canvases, model routing, storage, billing, audits and security controls.
+The administration workspace covers users, workspaces, canvases, model routing and access groups, agent skills, storage, recharge plans, support tickets, billing, audits and security controls.
+
+### Runtime status and operational boundaries
+
+![Huixu system status and runtime monitoring](docs/media/system-status.webp)
+
+The system status view brings runtime, database and generation queues, storage services and release information into one operational view.
 
 ## Generated Results
 
@@ -77,7 +105,7 @@ A single workspace can preserve character references, story beats, generated sce
 
 ## Product Status
 
-Huixu is under active development. The current public version is `0.2.5`.
+Huixu is under active development. The current public showcase version is `1.0.4`, with the canvas, asset, generation, sharing, workspace, billing, media-processing and model-governance loops connected end to end.
 
 Online product: [studio.seqvec.com](https://studio.seqvec.com/)
 

@@ -5,9 +5,11 @@
 - `huixu-icon.svg`：绘序产品图标
 - `canvas-workflow.webp`：无限画布与生成节点工作流
 - `generation-panel.webp`：画布内生成参数配置
+- `video-generation.webp`：画布内视频参数、参考素材与结果预览
 - `workspace-usage.webp`：个人用量、容量与积分流水
 - `project-gallery.webp`：工作空间与项目列表
 - `operations-dashboard.webp`：平台运营管理概览
+- `system-status.webp`：平台系统状态、队列与存储监控
 - `generated-storyboard.webp`：情绪与镜头分镜示例
 - `generated-character-sheet.webp`：角色多角度一致性示例
 - `generated-museum-scene.webp`：AI 生成场景示例
