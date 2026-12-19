@@ -42,7 +42,7 @@ Results do not have to be endpoints. Images, video, voice and prompts can return
 - **Expanded video generation**: multimodal references, first/last-frame mode, video editing and video extension, plus previous/next preview for multi-image and multi-video results.
 - **Workspace experience**: unified navigation, creation home, inspiration feed, saved personal generation preferences, inline card renaming, smart reference completion, creator profiles and honors.
 - **Billing and benefits**: WeChat and Alipay top-ups, point ledgers, team budgets, shared quota pools and monthly plans with reservations, settlement, refunds and usage history.
-- **Operations and compliance**: model governance, content safety, support tickets, announcements, system status and audit views; generated content includes in-product notices, file labels and provenance information.
+- **Compliance and security governance**: content-safety rule libraries and hit records, login protection and audit, full generation-call timelines, compliance feature switches, review/support/operations notifications, compliance case handling and algorithm records, emergency response and admin operation audit; generated content includes explicit notices, file labels and provenance information.
 
 ## Core Capabilities
 
@@ -64,7 +64,7 @@ Results do not have to be endpoints. Images, video, voice and prompts can return
 | Sharing and teams | Publish read-only projects with covers and showcase video; teams support roles, storage, point budgets and usage records |
 | Tasks, billing and benefits | Review reservations, settlement, refunds, storage usage, top-up orders, team budgets, shared quota pools and monthly plans |
 | Model governance and routing | Model categories, icons, access groups, route capabilities, health checks, concurrency, fallback, unified billing and admin visibility |
-| Compliance and provenance | Generated-content notices, visible badges and file labels, content review, human review, provenance verification and audit trails |
+| Compliance and provenance | Explicit AI-content labels, content-safety rules and hit records, login and admin audit, generation call trails, review notifications, algorithm records, emergency response and data retention |
 
 ## Product Interface
 
@@ -133,6 +133,51 @@ Asset cards turn characters, props and scenes from one-off assets into reusable 
 
 Character cards, scene cards, image results and video generation nodes connect on one infinite canvas. Node relationships, asset versions and generation state remain traceable, and each result becomes input for the next step.
 
+## Compliance and Security Governance
+
+Yinglu brings content safety, account security, generation traceability, risk handling, notification routing and admin audit into one governance system. The admin screenshots below have been redacted to remove account details, contact information, source addresses, prompts, internal route identifiers, sensitive terms and specific user IDs.
+
+### Content-Safety Rule Library
+
+![Yinglu admin content-safety rule library](docs/media/yinglu-admin-content-safety.webp)
+
+The content-safety page manages the rule library, hit records, benign phrases, rule testing, statistics and version snapshots. Each rule carries a category, severity, enabled state, legal basis and version, with batch import and rule creation. Audit options cover original-text retention periods, hit-text retention and email blocking so teams can validate rules continuously and retain compliance evidence.
+
+### Login Protection and Login Audit
+
+![Yinglu admin login and permission audit](docs/media/yinglu-admin-login-audit.webp)
+
+Login and permissions includes login protection, role permissions and login audit. Audit records cover successful logins, registration and related events, with filters for time, event, result and keywords. Each record keeps the account, operator, source address, client, result, reason and timestamp for investigating abnormal logins and tracing account-security events.
+
+### End-to-End Generation Call Logs
+
+![Yinglu admin generation call logs](docs/media/yinglu-admin-call-logs.webp)
+
+Call logs break a generation request into submission parameters, platform queue, execution route, upstream task and task result, retaining operation type, aspect ratio, clarity, reference counts, stage timestamps and settlement status. When a request is waiting for review, fails or delivers abnormally, operators can locate the exact stage from one view.
+
+### Compliance Feature Switches
+
+![Yinglu admin compliance feature switches](docs/media/yinglu-admin-feature-switches.webp)
+
+Feature switches independently control explicit labeling, generated-result review, uploaded-asset review, compliance export and retention, exemption requests, email notifications and overview compliance metrics. Changes take effect immediately, and disabling a compliance-restricted switch is written to the admin operation audit.
+
+### Review, Support and Operations Notifications
+
+![Yinglu admin notification settings](docs/media/yinglu-admin-notifications.webp)
+
+Notification settings configure recipients for review, support and operations groups, with independent event switches for suspected or confirmed generation violations, suspicious or violating uploads, user reports, appeals, support tickets, site-status incidents and account-security reminders. Delivery history retains all, failed, pending and delivered states and supports immediate delivery.
+
+### Compliance Case Handling and Algorithm Records
+
+![Yinglu admin compliance case handling](docs/media/yinglu-admin-compliance-cases.webp)
+
+The compliance workspace covers pending cases, generation traces, exemption ledgers, data and retention, with filters for time, case type, status and keywords. It also maintains account-closure balance records, algorithm records and emergency event history, with entry points for adding algorithm records and recording platform-level pause, isolation and recovery actions.
+
+### Admin Operation Audit
+
+![Yinglu admin operation audit](docs/media/yinglu-admin-operation-audit.webp)
+
+Operation audit searches governance actions by operator, operation, target, time range and source, recording the action name, description, operator, target type, source environment and timestamp. It covers key administrative changes such as public model status, candidate-route checks, user-profile updates and point adjustments.
 ## From Reference to Finished Output
 
 ```mermaid

@@ -13,6 +13,13 @@
 - `yinglu-asset-character.webp`：角色资产卡与引用信息
 - `yinglu-asset-scene.webp`：场景资产卡与状态方案
 - `yinglu-canvas-workflow.webp`：资产卡、图片结果与视频生成节点的画布工作流
+- `yinglu-admin-content-safety.webp`：后台内容安全规则库、命中记录与版本快照（已脱敏）
+- `yinglu-admin-login-audit.webp`：后台登录保护、角色权限与登录审计（已脱敏）
+- `yinglu-admin-call-logs.webp`：后台生成调用参数、阶段链路与结果记录（已脱敏）
+- `yinglu-admin-feature-switches.webp`：后台合规与运营功能开关（已脱敏）
+- `yinglu-admin-notifications.webp`：后台审核、客服与运维通知设置（已脱敏）
+- `yinglu-admin-compliance-cases.webp`：后台合规处置、算法档案与应急事件（已脱敏）
+- `yinglu-admin-operation-audit.webp`：后台治理操作审计（已脱敏）
 - `generated-storyboard.webp`：情绪与镜头分镜示例
 - `generated-character-sheet.webp`：角色多角度一致性示例
 - `generated-museum-scene.webp`：AI 生成场景示例
