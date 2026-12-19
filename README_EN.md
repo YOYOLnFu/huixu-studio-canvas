@@ -1,88 +1,107 @@
 <div align="center">
-  <img src="docs/media/huixu-icon.svg" width="92" alt="Huixu icon" />
-  <h1>Huixu Studio</h1>
-  <p><strong>An infinite canvas workspace for AI image and video creation.</strong></p>
-  <p><a href="https://studio.seqvec.com/"><strong>Try Huixu</strong></a> · <a href="README.md">中文</a></p>
+  <img src="docs/media/yinglu-icon.png" width="92" alt="Yinglu icon" />
+  <h1>Yinglu</h1>
+  <p><strong>From a single idea to a finished production.</strong></p>
+  <p>An all-in-one AI workspace for images, video, short drama, motion comics, e-commerce visuals and team production.</p>
+  <p>
+    <a href="https://yinglu.seqvec.com/"><strong>Try Yinglu</strong></a>
+    · <a href="README.md">中文</a>
+    · <a href="ROADMAP.md">Roadmap</a>
+    · <a href="SUPPORT.md">Support</a>
+  </p>
+  <p>
+    <img alt="Product status" src="https://img.shields.io/badge/status-active-b7f34a" />
+    <img alt="Version" src="https://img.shields.io/badge/version-1.0.4-111111" />
+    <img alt="Updated" src="https://img.shields.io/badge/updated-2026.12-2ea7ff" />
+  </p>
 </div>
 
 > [!IMPORTANT]
-> This is the official product showcase and feedback repository. It does not contain the Huixu source code and is not an open-source software repository.
+> This is the official product showcase and feedback repository for Yinglu. It does not contain the Yinglu source code and is not an open-source software repository. Online services, brand assets and product interfaces are protected by their applicable terms.
 
-![Huixu infinite canvas workflow](docs/media/canvas-workflow.webp)
+![Yinglu creation entry and inspiration feed](docs/media/yinglu-home.webp)
 
-Huixu brings references, prompts, AI generation, result versions, reusable assets and project delivery into one persistent canvas. It is designed for creators and visual teams whose work continues beyond a single prompt.
+<p align="center"><sub>Start image, video, text and agent work from one entry point, then carry ideas, references and results into an infinite canvas</sub></p>
 
-## Highlights
+## What Is Yinglu
 
-- Infinite canvas with connected media and generation nodes
-- AI image and video generation with model-aware parameters
-- Visual aspect-ratio controls and a clarity/resolution matrix
-- Image, video and audio references
-- Previous/next preview for multi-image and multi-video results
-- Crop, rotate, mirror, erase, split, frame capture, audio extraction and trimming tools
-- Collapsible canvas groups for large projects
-- Workspace asset library and reusable generation results
-- Task history, version comparison, billing and automatic refunds
-- Read-only project publishing and project duplication
-- Team roles, storage quotas and shared point budgets
-- Model categories, icons, access groups and route health management
-- Capability-based model routing with unified billing
-- Canvas agent skills that plan nodes and turn a script into executable storyboard shots
-- Reusable prompts, official templates and canvas templates
-- In-product support tickets with admin replies, announcements and release notes
+An AI generator answers one prompt at a time. Real projects also need character consistency, reusable props and scenes, storyboards, shot images, video segments, version comparison, team budgets and a clear handoff.
 
-## Product Interface
+Yinglu brings those steps into one workspace. Start from a prompt or reference, organize nodes and relationships on an infinite canvas, build reusable asset cards for characters, props and scenes, or use an agent to turn a goal into executable production stages. Dedicated short-drama, motion-comic and e-commerce workspaces carry projects through final episode assembly, batch assets and product-image delivery.
 
-Screenshots below are from the current public showcase version `1.0.4`. They describe product direction and interaction; displayed data is showcase material, not a demo or production configuration.
+Results do not have to be endpoints. Images, video, voice and prompts can return to the canvas as context for the next iteration.
 
-### Visual generation controls in context
+## Recent Highlights
 
-![Image generation settings inside the canvas](docs/media/generation-panel.webp)
+- **Asset card center**: characters, props and scenes share one reusable structure. Characters support looks, reference views, expression sheets and voice profiles; props support versions, multi-angle views and detail sheets; scenes support states, plans, panoramas and reverse shots. Main images can be selected and regenerated explicitly, and canvas references use the current main image by default.
+- **Cross-workflow asset references**: character and prop cards act as subject references while scene cards act as background references in canvas generation. Short-drama cast, prop and scene settings can bind matching asset cards and read the locked card reference during shot and video generation.
+- **Bulk replacement for repeated mentions**: `@` references show occurrence counts and can replace or remove every same-name mention while preserving the original reference metadata.
+- **E-commerce visual workspace**: quick scenarios, image types, platforms, languages and visual styles; per-image model, aspect ratio, clarity and output count; version history and ZIP export of the selected versions.
+- **Short-drama workflow**: import UTF-8 `.txt` / `.md` novels, follow a dynamic next-step guide, open an episode in a dedicated refinement canvas, and assemble finished video segments into a full episode MP4 on the server.
+- **Canvas agent and one-click production**: a production wizard turns a goal into setting cards, storyboards, shot images, video segments and a final output. Confirmed budgets lead to dependency-aware execution with per-node progress, stop and resume.
+- **Expanded video generation**: multimodal references, first/last-frame mode, video editing and video extension, plus previous/next preview for multi-image and multi-video results.
+- **Workspace experience**: unified navigation, creation home, inspiration feed, saved personal generation preferences, inline card renaming, smart reference completion, creator profiles and honors.
+- **Billing and benefits**: WeChat and Alipay top-ups, point ledgers, team budgets, shared quota pools and monthly plans with reservations, settlement, refunds and usage history.
+- **Operations and compliance**: model governance, content safety, support tickets, announcements, system status and audit views; generated content includes in-product notices, file labels and provenance information.
 
-Prompts, references, visual aspect-ratio controls, clarity, estimated points and generation actions stay inside the active canvas workflow.
+## Core Capabilities
 
-### Multi-result previews stay connected
+| Capability | What you can do |
+| --- | --- |
+| Unified creation entry | Switch between image, video, text and agent modes, starting from the inspiration feed or a blank canvas |
+| Infinite canvas | Pan, zoom, multi-select, copy, undo, group, connect nodes, inspect relationships and publish read-only previews |
+| Image and video generation | Configure model, aspect ratio, clarity, duration, output count and estimated points; use multimodal references, first/last frames, video editing and extension |
+| Multi-result previews | Switch among images or video segments inside one generation card and reuse any result as the next input |
+| Asset card center | Keep character, prop and scene looks, versions, states, main images, reference views, prompts and voice profiles together |
+| Structured references | Mention canvas nodes, assets, asset cards and character voices with `@`, with occurrence counts and bulk replacement |
+| Canvas agent | Turn a goal into staged plans and executable nodes, confirm the budget, run dependent work in parallel or sequence, then stop or resume |
+| Short drama and motion comics | Novel import, storyboards, shot images, refinement canvas, video segments, full-episode MP4 assembly and production proof PDF |
+| E-commerce visuals | Product and style references, per-image model and specifications, copy and visual direction, version comparison and ZIP export |
+| Storyboards and 3D previs | Organize storyboard, directing and previs work in the same workspace before image and video generation |
+| Media tools | Crop, rotate, mirror, erase, split, capture frames, extract audio, process ranges and explore 360° panoramas |
+| Assets and history | Manage image, video, audio and document assets; inspect task progress, project history, result versions and retries |
+| Inspiration and creator profiles | Browse public prompt inspiration and bring it into creation; publish a profile, works, honors and public contact details |
+| Sharing and teams | Publish read-only projects with covers and showcase video; teams support roles, storage, point budgets and usage records |
+| Tasks, billing and benefits | Review reservations, settlement, refunds, storage usage, top-up orders, team budgets, shared quota pools and monthly plans |
+| Model governance and routing | Model categories, icons, access groups, route capabilities, health checks, concurrency, fallback, unified billing and admin visibility |
+| Compliance and provenance | Generated-content notices, visible badges and file labels, content review, human review, provenance verification and audit trails |
 
-<table>
-  <tr>
-    <td width="50%"><img src="docs/media/video-generation.webp" alt="Video generation settings and references" /></td>
-    <td width="50%"><img src="docs/media/canvas-workflow.webp" alt="Connected canvas generation workflow" /></td>
-  </tr>
-  <tr>
-    <td align="center">Video parameters, references and preview</td>
-    <td align="center">Multiple results continuing through one canvas</td>
-  </tr>
-</table>
+## Public Product Interface
 
-Multiple images or videos in one generation card can be previewed with previous/next controls, while stacked reference thumbnails remain individually selectable.
+> The screenshots below were captured from public pages on `2026-12-19`. They contain no order, private project or customer data. Signed-in asset cards, short-drama, e-commerce, canvas-agent and admin screens may evolve independently; the live product is the source of truth.
 
-### Usage and billing visibility
+### Unified Creation Entry
 
-![Personal usage and point history](docs/media/workspace-usage.webp)
+![Yinglu creation home](docs/media/yinglu-home.webp)
 
-Creators can inspect point reservations, refunds, storage usage and recent account activity without asking an administrator.
+Image, video, text and agent creation share one entry point. Goals, references and settings can continue into the canvas workflow.
 
-### Persistent project spaces
+### Inspiration Feed
 
-![Workspace and project gallery](docs/media/project-gallery.webp)
+![Yinglu inspiration feed](docs/media/yinglu-inspiration.webp)
 
-Personal and team workspaces keep canvases, project history and capacity status organized in one place.
+Browse public prompts and examples by source, content type and category; inspect the method, copy the prompt or bring it into your own workflow.
 
-### Operations and governance
+## From Reference to Finished Output
 
-![Huixu operations dashboard](docs/media/operations-dashboard.webp)
+```mermaid
+flowchart LR
+  A[Prompt and references] --> B[Unified creation entry]
+  B --> C[Asset cards: character / prop / scene]
+  C --> D[Storyboard and shot design]
+  D --> E[Image generation and version comparison]
+  E --> F[Video generation / editing / extension]
+  F --> G[Refinement canvas]
+  G --> H[Episode or e-commerce delivery]
+  H --> C
+  E --> B
+```
 
-The administration workspace covers users, workspaces, canvases, model routing and access groups, agent skills, storage, recharge plans, support tickets, billing, audits and security controls.
-
-### Runtime status and operational boundaries
-
-![Huixu system status and runtime monitoring](docs/media/system-status.webp)
-
-The system status view brings runtime, database and generation queues, storage services and release information into one operational view.
+Asset cards keep characters, props and scenes consistent; the canvas preserves generation relationships; dedicated workspaces carry the project to a deliverable result.
 
 ## Generated Results
 
-A single workspace can preserve character references, story beats, generated scenes and final video so each result can become context for the next iteration.
+A single workspace can hold character references, story beats, scene images and final video so each iteration becomes context for the next one.
 
 <table>
   <tr>
@@ -103,25 +122,47 @@ A single workspace can preserve character references, story beats, generated sce
 
 <p align="center"><strong>15-second silent animated preview</strong> · <a href="https://github.com/YOYOLnFu/huixu-studio-canvas/raw/refs/heads/main/docs/media/ai-generated-video.mp4">Download the original MP4</a> · H.264 · 1280×720</p>
 
+## Who It Is For
+
+- Creators who compare multiple image and video iterations
+- Visual teams producing short dramas, motion comics, storyboards and advertising films
+- E-commerce teams generating product hero images, detail pages, ad creatives and social content in batches
+- Studios that want unified model access, reusable assets, team budgets and reliable delivery
+
 ## Product Status
 
-Huixu is under active development. The current public showcase version is `1.0.4`, with the canvas, asset, generation, sharing, workspace, billing, media-processing and model-governance loops connected end to end.
+Yinglu is under active development. The current public showcase version is `1.0.4`, with showcase content updated through `2026-12`. The infinite canvas, unified creation entry, asset cards, image and video generation, short-drama and e-commerce workspaces, teams, billing and model governance form one connected workflow. See [CHANGELOG.md](CHANGELOG.md) and [ROADMAP.md](ROADMAP.md) for details.
 
-Online product: [studio.seqvec.com](https://studio.seqvec.com/)
+Online product: [yinglu.seqvec.com](https://yinglu.seqvec.com/)
 
-New accounts do not receive free generation points by default. Public content and canvas organization remain available, while paid model calls require a recharge or a team budget.
+> Models, prices, promotions, payment options and availability are determined by the live product and server response.
 
-## Feedback
+## Feedback and Contact
 
-Use GitHub Issues for reproducible product bugs and feature requests. Please read [SECURITY.md](SECURITY.md) before reporting a security issue, and do not publish vulnerability details in a public issue.
+Use the [Bug Report](https://github.com/YOYOLnFu/huixu-studio-canvas/issues/new?template=bug_report.yml) or [Feature Request](https://github.com/YOYOLnFu/huixu-studio-canvas/issues/new?template=feature_request.yml) issue templates. Please read [SECURITY.md](SECURITY.md) before reporting a security issue, and do not publish vulnerability details in a public issue.
 
-## Contact
-
-For product partnerships, private deployment or business inquiries, email [yoyo@seqvec.com](mailto:yoyo@seqvec.com) or scan the WeChat QR code below.
+For partnerships, private deployment or business inquiries, email [yoyo@seqvec.com](mailto:yoyo@seqvec.com) or scan the WeChat QR code below.
 
 <p align="center">
-  <img src="docs/media/wechat-contact.png" width="280" alt="WeChat contact QR code" />
-  <br />Please mention “Huixu” or your collaboration topic.
+  <img src="docs/media/wechat-contact.png" width="280" alt="Yinglu business contact WeChat QR code" />
+  <br />Please mention “Yinglu” or your collaboration topic.
 </p>
 
-Copyright © 2026 Huixu Studio. All rights reserved. See [LICENSE](LICENSE).
+## About This Repository
+
+This repository is used only to:
+
+- Present Yinglu's product direction and public capabilities
+- Publish release summaries and the product roadmap
+- Collect product feedback and feature requests
+- Host public showcase media and brand-use boundaries
+
+It does not contain source code, deployment packages, database schemas, model keys, internal APIs, production configuration or customer data. See [LICENSE](LICENSE) and [BRAND.md](BRAND.md).
+
+---
+
+<div align="center">
+  <strong>Yinglu — give every idea its own path.</strong>
+  <br />
+  <sub>Copyright © 2026 Yinglu Creative Platform. All rights reserved.</sub>
+</div>

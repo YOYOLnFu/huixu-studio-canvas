@@ -1,8 +1,11 @@
 blank_issues_enabled: false
 contact_links:
-  - name: 账户、订单与私有工程支持
-    url: https://studio.seqvec.com/
-    about: 请登录绘序后通过站内支持入口处理隐私相关问题。
-  - name: 安全问题
-    url: https://studio.seqvec.com/
-    about: 请登录绘序后通过站内支持入口报告，并先阅读 SECURITY.md。不要公开漏洞细节。
+  - name: 账户、支付与私有内容
+    url: https://yinglu.seqvec.com/support
+    about: 请登录萤鹿后通过站内支持入口处理隐私相关问题。
+  - name: 安全报告
+    url: https://yinglu.seqvec.com/support
+    about: 请登录萤鹿后通过站内支持入口报告，并先阅读 SECURITY.md。不要公开漏洞细节。
+  - name: 帮助与产品说明
+    url: https://yinglu.seqvec.com/
+    about: 查看在线产品、当前能力与公开说明。
