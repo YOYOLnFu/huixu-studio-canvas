@@ -66,9 +66,15 @@ Results do not have to be endpoints. Images, video, voice and prompts can return
 | Model governance and routing | Model categories, icons, access groups, route capabilities, health checks, concurrency, fallback, unified billing and admin visibility |
 | Compliance and provenance | Generated-content notices, visible badges and file labels, content review, human review, provenance verification and audit trails |
 
-## Public Product Interface
+## Product Interface
 
-> The screenshots below were captured from public pages on `2026-12-19`. They contain no order, private project or customer data. Signed-in asset cards, short-drama, e-commerce, canvas-agent and admin screens may evolve independently; the live product is the source of truth.
+> The screenshots below illustrate the current product interface and interaction direction and were collected through `2026-12`. Account names, point balances, workspaces, works and generated results shown in the screenshots are interface examples only and do not represent a demo or production configuration.
+
+### Unified Workbench
+
+![Yinglu creation workbench](docs/media/yinglu-workbench.webp)
+
+The workbench brings the creation entry, recent canvases, creative skills, quick actions, personal points and team budget onto one page so work can start from an idea, an existing project or a repeatable workflow.
 
 ### Unified Creation Entry
 
@@ -81,6 +87,51 @@ Image, video, text and agent creation share one entry point. Goals, references a
 ![Yinglu inspiration feed](docs/media/yinglu-inspiration.webp)
 
 Browse public prompts and examples by source, content type and category; inspect the method, copy the prompt or bring it into your own workflow.
+
+### Canvas Library and Project Management
+
+![Yinglu canvas library](docs/media/yinglu-canvas-library.webp)
+
+Canvases in a workspace are presented with covers, names and update times, with search, continue-editing and new-canvas actions. Results from short drama, e-commerce, storyboards and character design remain available as project assets.
+
+### Image Generation Workbench
+
+![Yinglu image generation workbench](docs/media/yinglu-image-studio.webp)
+
+Configure the output scenario, prompt, skills, references, model and specifications on the left, inspect the current work in the center, and review running tasks and generation history on the right.
+
+### Video Generation Workbench
+
+![Yinglu video generation workbench](docs/media/yinglu-video-studio.webp)
+
+The video workbench organizes prompts, first frames or reference videos, motion references, model choice and budget around a shot goal, with results and previous clips on the same page.
+
+### E-commerce Creation Workbench
+
+![Yinglu e-commerce creation workbench](docs/media/yinglu-ecommerce-workbench.webp)
+
+E-commerce creation progresses through preparing materials, choosing a visual direction, confirming the plan, generating images and exporting deliverables, with product details, image types and composition requirements in one side panel.
+
+### Asset Card Center
+
+<table>
+  <tr>
+    <td width="50%"><img src="docs/media/yinglu-asset-character.webp" alt="Yinglu character asset card" /></td>
+    <td width="50%"><img src="docs/media/yinglu-asset-scene.webp" alt="Yinglu scene asset card" /></td>
+  </tr>
+  <tr>
+    <td align="center">Character card: identity, looks, reference views, voice and reference format</td>
+    <td align="center">Scene card: subject anchor, states and plans, reference views and reference format</td>
+  </tr>
+</table>
+
+Asset cards turn characters, props and scenes from one-off assets into reusable creative entities across canvases, short drama and e-commerce workflows. Completeness checks, summaries, main images, reference copying and prompt snapshots help teams stay consistent.
+
+### Canvas Workflow
+
+![Yinglu asset cards and video generation nodes on a canvas](docs/media/yinglu-canvas-workflow.webp)
+
+Character cards, scene cards, image results and video generation nodes connect on one infinite canvas. Node relationships, asset versions and generation state remain traceable, and each result becomes input for the next step.
 
 ## From Reference to Finished Output
 
